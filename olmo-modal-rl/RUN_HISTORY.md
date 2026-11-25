@@ -1,5 +1,7 @@
 # Experiment run history
 
+[Training charts and exported W&B metrics](charts/README.md)
+
 Personal OLMo/GSM8K experiment log for `AMX07/nanochat`; not an upstream nanochat result or a completed CS336 assignment submission.
 All trained runs below started from **OLMo-2-0425-1B base**, without prior SFT or RFT. Completed/stopped status last verified November 25, 2026.
 
